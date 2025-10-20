@@ -43,5 +43,18 @@ class CuentaTest {
 		cuenta.retirar(500.0);
 		assertEquals(-500.0, cuenta.getSaldo());
 	}
+	
+	@Test
+	void test0014() {
+		c12345.retirar(200.0);
+		c67890.retirar(350.0);
+		c12345.ingresar(100.0);
+		c67890.retirar(200.0);
+		c67890.retirar(150.0);
+		c12345.retirar(200.0);
+		c67890.ingresar(50.0);
+		c67890.retirar(100.0);
+	}
+		
 
 }
