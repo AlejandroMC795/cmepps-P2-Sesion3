@@ -9,15 +9,21 @@ public class Cuenta {
 	}
 	
 	public void ingresar(double d) {
-		
+		this.saldo+=d;
 	}
 
 	public Double getSaldo() {
-		return 500.0;
+		return saldo;
 	}
 
 	public void retirar(double d) {
-		
+		this.saldo-=d;
 	}
 
+	public void setSaldo(Double saldo) {
+		this.saldo = saldo;
+	}
+		
+	
+	
 }
