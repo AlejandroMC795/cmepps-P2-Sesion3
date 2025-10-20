@@ -13,9 +13,13 @@ import pck.Cuenta;
 class CuentaTest {
 		
 	private static Cuenta cuenta;
+	private static Cuenta c12345;
+	private static Cuenta c67890;
 	
 	@BeforeAll
 	static void setUpBeforeClass() throws Exception {
+		c12345 = new Cuenta(50);
+		c67890 = new Cuenta(0);
 		cuenta = new Cuenta(0);
 	}
 
@@ -26,6 +30,8 @@ class CuentaTest {
 	@BeforeEach
 	void setUp() throws Exception {
 		cuenta.setSaldo(0.0);
+		c12345.setSaldo(50.0);
+		c67890.setSaldo(0.0);
 	}
 
 	@AfterEach
