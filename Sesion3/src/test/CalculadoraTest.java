@@ -8,8 +8,12 @@ import org.junit.jupiter.api.BeforeAll;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;
 
-class CalculadoraTest {
+import pck.Calculadora;
 
+class CalculadoraTest {
+	
+	Calculadora calc = new Calculadora();
+	
 	@BeforeAll
 	static void setUpBeforeClass() throws Exception {
 	}
